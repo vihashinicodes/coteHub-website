@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COTE</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+     <div class="hero1">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <a class="logo" href="index.html">
+            <img src="assets/resources/index/cote logo.svg" alt="CoTE Logo">
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about us.html" >About Us</a></li>
+            <li><a href="governing board.html"class="active">Governing Board</a></li>
+            <li><a href="our chambers.html">Our Chambers</a></li>
+            <li><a href="who can join.html">Who Can Join</a></li>
+            <li><a href="contact us.html">Contact Us</a></li>
+        </ul>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+    <!-- Hero Content -->
+    <div class="hero-content1">
+        <h1>Governing Board</h1>
+    </div>
+
+</div>
+<div class="grid">
+ 
+  <div class="card">
+    <div class="avatar-wrap"><img src="assets/resources/governing%20board/prabhu.webp" alt="Mr. M M Prabhu"><div class="avatar">MP</div></div>
+    <div class="name">Mr. M M Prabhu</div>
+    <div class="role">Chairman</div>
+    <div class="watermark">COTE</div>
+  </div>
+ 
+  <div class="card">
+    <div class="avatar-wrap"><img src="assets/resources/governing%20board/prasanna.webp" alt=""><div class="avatar">VP</div></div>
+    <div class="name">Mr. V Prasanna Rao</div>
+    <div class="role">Vice Chairman</div>
+    <div class="watermark">COTE</div>
+  </div>
+ 
+  <div class="card">
+    <div class="avatar-wrap"><img src="assets/resources/governing%20board/kumaresh.webp" alt=""><div class="avatar">KB</div></div>
+    <div class="name">CA Kumaresh Babu</div>
+    <div class="role">Chief Financial Officer (CFO)</div>
+    <div class="watermark">COTE</div>
+  </div>
+ 
+  <div class="card">
+    <div class="avatar-wrap"><img src="assets/resources/governing%20board/r.prabhu.webp" alt=""><div class="avatar">PR</div></div>
+    <div class="name">Mr. Prabhu Rangaswamy</div>
+    <div class="role">Mission Director</div>
+    <div class="watermark">COTE</div>
+  </div>
+ 
+  <div class="card">
+    <div class="avatar-wrap"><img src="assets/resources/governing%20board/sindya.webp" alt=""><div class="avatar">ST</div></div>
+    <div class="name">Ms. Sinddya Thambithurai</div>
+    <div class="role">Forum Secretary</div>
+    <div class="watermark">COTE</div>
+  </div>
+ 
+</div>
+ <!--================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <img src="assets/resources/index/cote logo.svg" class="footer-logo" alt="Logo">
+            <p>
+                Empowering businesses, strengthening communities,
+                and driving economic growth for over 30 years.
+            </p>
+            <div class="footersocial">
+                <a href="#" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Company</h4>
+             <a href="about us.html">About us</a>
+            <a href="governing board.html">Governing Board</a>
+            <a href="our chambers.html">Our Chambers</a>
+            <a href="who can join.html">Who Can Join</a>
+            <a href="contact us.html">Contact Us</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p><i class="fa-solid fa-phone"></i> +91 9876543201</p>
+            <p><i class="fa-solid fa-envelope"></i> info@chamberoftrade.org</p>
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                No.34, Peri Garden road,<br>
+                Vinayapuram (North), Saravanampatti,<br>
+                Coimbatore - 641035
+            </p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Copyright © 2026 COTE. All rights reserved.</p>
+        <div>
+            <a href="#">Term &amp; Condition</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  /* ============================================================
+     1. RESPONSIVE HAMBURGER MENU
+  ============================================================ */
+  const menuBtn      = document.getElementById("menuBtn");
+  const navLinks     = document.getElementById("navLinks");
+  const socialIcons  = document.querySelector(".social-icons");
+  const navLinkItems = navLinks.querySelectorAll("a");
+
+  const openIcon  = '<i class="fa-solid fa-bars"></i>';
+  const closeIcon = '<i class="fa-solid fa-xmark"></i>';
+
+  menuBtn.setAttribute("aria-expanded", "false");
+  menuBtn.setAttribute("aria-controls", "navLinks");
+  menuBtn.setAttribute("aria-label", "Toggle navigation menu");
+
+  function openMenu() {
+    navLinks.classList.add("show");
+    socialIcons.classList.add("show");
+    menuBtn.innerHTML = closeIcon;
+    menuBtn.setAttribute("aria-expanded", "true");
+  }
+
+  function closeMenu() {
+    navLinks.classList.remove("show");
+    socialIcons.classList.remove("show");
+    menuBtn.innerHTML = openIcon;
+    menuBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function toggleMenu() {
+    navLinks.classList.contains("show") ? closeMenu() : openMenu();
+  }
+
+  menuBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    toggleMenu();
+  });
+
+  // close after tapping a nav link (mobile only)
+  navLinkItems.forEach(link => {
+    link.addEventListener("click", () => {
+      if (window.innerWidth <= 991) closeMenu();
+    });
+  });
+
+  // close when tapping outside menu
+  document.addEventListener("click", (e) => {
+    if (!navLinks.contains(e.target) && !menuBtn.contains(e.target)) {
+      closeMenu();
+    }
+  });
+
+  // close on Escape key
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMenu();
+  });
+
+  // reset if resized back to desktop width
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 991) closeMenu();
+  });
+
+
+  /* ============================================================
+     2. FAQ ACCORDION
+  ============================================================ */
+  const faqBoxes = document.querySelectorAll(".faq-box");
+
+  faqBoxes.forEach(box => {
+    const question = box.querySelector(".faq-question");
+
+    question.addEventListener("click", () => {
+      const isActive = box.classList.contains("active");
+
+      // close all FAQ boxes first (accordion behaviour: one open at a time)
+      faqBoxes.forEach(b => b.classList.remove("active"));
+
+      // reopen the clicked one only if it wasn't already open
+      if (!isActive) {
+        box.classList.add("active");
+      }
+    });
+  });
+
+});
+
+</script>
+ 
+</body>
+</html>
